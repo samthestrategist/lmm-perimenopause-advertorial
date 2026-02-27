@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natural Remedies for Perimenopause: Why Single-Ingredient Supplements Fail</title>
+    <meta name="description" content="The surprising reason your perimenopause supplements aren't working — and the 4-ingredient approach that addresses the hormonal cascade at its source.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #E91E63;
+            --primary-light: #FCE4EC;
+            --bg: #FFFFFF;
+            --text-dark: #1A1A1A;
+            --text-light: #6B7280;
+            --content-width: 720px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-weight: 400;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: var(--bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.25;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            padding: 10px 20px;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        .top-bar span {
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--text-light);
+        }
+
+        /* Article Container */
+        .article {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero */
+        .hero {
+            padding-top: 40px;
+        }
+
+        .hero-image {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 32px;
+            object-fit: cover;
+            max-height: 480px;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-subhead {
+            font-size: 18px;
+            color: var(--text-light);
+            line-height: 1.6;
+            margin-bottom: 40px;
+            border-left: 3px solid var(--primary);
+            padding-left: 16px;
+        }
+
+        /* Section headings */
+        .section-heading {
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-top: 48px;
+            margin-bottom: 20px;
+        }
+
+        /* Body text */
+        .article p {
+            font-size: 17px;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        /* Pull quote */
+        .pull-quote {
+            border-top: 2px solid var(--primary-light);
+            border-bottom: 2px solid var(--primary-light);
+            padding: 28px 0;
+            margin: 36px 0;
+            text-align: center;
+        }
+
+        .pull-quote p {
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            font-style: italic;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .pull-quote .attribution {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 400;
+            font-style: normal;
+            color: var(--text-light);
+        }
+
+        /* Cascade list */
+        .cascade-list {
+            background: #F9FAFB;
+            border-radius: 10px;
+            padding: 28px 28px 8px;
+            margin: 24px 0 28px;
+        }
+
+        .cascade-item {
+            font-size: 16px;
+            margin-bottom: 18px;
+            padding-left: 0;
+            line-height: 1.6;
+        }
+
+        .cascade-item strong {
+            color: var(--primary);
+        }
+
+        /* Expert callout */
+        .expert-callout {
+            background: var(--primary-light);
+            border-left: 4px solid var(--primary);
+            border-radius: 0 8px 8px 0;
+            padding: 20px 24px;
+            margin: 32px 0;
+        }
+
+        .expert-callout p {
+            font-size: 15px;
+            color: var(--text-dark);
+            margin-bottom: 0;
+            font-style: italic;
+        }
+
+        /* Product card */
+        .product-intro {
+            background: #FAFAFA;
+            border-radius: 12px;
+            padding: 32px;
+            margin: 36px 0;
+            text-align: center;
+        }
+
+        .product-image {
+            max-width: 280px;
+            margin: 0 auto 24px;
+            border-radius: 8px;
+        }
+
+        .product-intro h3 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        /* Ingredient list */
+        .ingredient-list {
+            text-align: left;
+            margin: 24px 0;
+        }
+
+        .ingredient-item {
+            padding: 14px 0;
+            border-bottom: 1px solid #E5E7EB;
+            font-size: 16px;
+        }
+
+        .ingredient-item:last-child {
+            border-bottom: none;
+        }
+
+        .ingredient-item strong {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .ingredient-item span {
+            display: inline;
+            color: var(--text-light);
+        }
+
+        .transparency-note {
+            font-size: 15px;
+            color: var(--text-light);
+            text-align: center;
+            margin-top: 16px;
+            font-style: italic;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            margin-top: 48px;
+        }
+
+        .testimonial {
+            border: 1px solid #E5E7EB;
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+            background: var(--bg);
+        }
+
+        .testimonial-stars {
+            color: #F59E0B;
+            font-size: 18px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .testimonial-text {
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .testimonial-meta {
+            font-size: 13px;
+            color: var(--text-light);
+            margin-top: 2px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-light) 0%, #FFF0F3 100%);
+            border-radius: 16px;
+            padding: 48px 32px;
+            margin: 48px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .cta-guarantee {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-bottom: 8px;
+        }
+
+        .cta-discount {
+            display: inline-block;
+            background: var(--primary);
+            color: #fff;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 28px;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            align-items: center;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            padding: 16px 40px;
+            border-radius: 9999px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            text-align: center;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            width: 100%;
+            max-width: 360px;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(233, 30, 99, 0.3);
+        }
+
+        .cta-btn-primary {
+            background: var(--primary);
+            color: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(233, 30, 99, 0.25);
+        }
+
+        .cta-btn-secondary {
+            background: #FFFFFF;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .cta-btn-secondary:hover {
+            box-shadow: 0 8px 24px rgba(233, 30, 99, 0.15);
+        }
+
+        .cta-best-value {
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        /* Disclosure */
+        .disclosure {
+            border-top: 1px solid #E5E7EB;
+            padding: 24px 20px;
+            margin-top: 20px;
+        }
+
+        .disclosure p {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            font-size: 12px;
+            color: var(--text-light);
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (min-width: 640px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero-subhead {
+                font-size: 20px;
+            }
+
+            .section-heading {
+                font-size: 30px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .cta-section {
+                padding: 56px 48px;
+            }
+
+            .cta-section h2 {
+                font-size: 32px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .hero {
+                padding-top: 56px;
+            }
+
+            .hero h1 {
+                font-size: 44px;
+                letter-spacing: -0.8px;
+            }
+
+            .pull-quote p {
+                font-size: 22px;
+            }
+
+            .product-intro {
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <span>Advertisement</span>
+    </div>
+
+    <!-- Article -->
+    <article class="article">
+
+        <!-- Hero -->
+        <header class="hero">
+            <img
+                src="https://cdn.shopify.com/s/files/1/0462/8591/4267/files/peri-CDN_LIFESTYLE_1_253dbfc1-9359-4d60-adf4-8eb45d2e6233.png?v=1771978713"
+                alt="Woman enjoying a calm morning moment with a warm cup of tea"
+                class="hero-image"
+                width="720"
+                height="480"
+                loading="eager"
+            >
+            <h1>She Felt Like She Was Losing Her Mind. Her Doctor Said It Was 'Just Stress.'</h1>
+            <p class="hero-subhead">How one woman discovered the real reason perimenopause supplements fail &mdash; and found the 4-herb approach that changed everything.</p>
+        </header>
+
+        <!-- Problem Section -->
+        <section>
+            <h2 class="section-heading">Nobody Warned Her About This</h2>
+
+            <p>At 46, Karen was the person everyone counted on. The reliable one. The one who never missed a deadline, never forgot a birthday, never lost her cool.</p>
+
+            <p>Then one Tuesday morning, she drove to work wearing two different shoes. One black. One navy.</p>
+
+            <p>"I'm so particular &mdash; I would never have done that before," she told her sister that night. "I feel like I'm losing my mind."</p>
+
+            <p>It wasn't just the shoes. It was the 3am wake-ups drenched in sweat. The brain fog that turned 30-minute tasks into 2-hour struggles. The weight that appeared around her middle overnight despite no change in diet. The rage that scared her &mdash; "that's not who I am."</p>
+
+            <p>Her doctor ran blood panels. Everything came back "normal." His diagnosis: "It's just stress. Try yoga."</p>
+
+            <p>But Karen knew. This wasn't stress. Something had shifted inside her body, and nobody was listening.</p>
+
+            <div class="pull-quote">
+                <p>"I just want to feel like myself again."</p>
+                <span class="attribution">That's what 70% of women ages 40&ndash;60 say when perimenopause symptoms begin.</span>
+            </div>
+        </section>
+
+        <!-- Root Cause -->
+        <section>
+            <h2 class="section-heading">The Hormonal Cascade Your Doctor Never Explained</h2>
+
+            <p>Here's what Karen's doctor didn't tell her: perimenopause isn't a single hormone declining in a straight line. It's a cascade.</p>
+
+            <p>When estrogen and progesterone start fluctuating wildly &mdash; not declining, <em>fluctuating</em> &mdash; it triggers a chain reaction across every system in your body.</p>
+
+            <div class="cascade-list">
+                <p class="cascade-item"><strong>Cortisol rises</strong> &rarr; you store belly fat and feel anxious for no reason.</p>
+                <p class="cascade-item"><strong>Melatonin drops</strong> &rarr; you can't sleep, even though you're exhausted.</p>
+                <p class="cascade-item"><strong>Serotonin destabilizes</strong> &rarr; mood swings, irritability, tears out of nowhere.</p>
+                <p class="cascade-item"><strong>Metabolism slows</strong> &rarr; the weight won't budge no matter what you do.</p>
+            </div>
+
+            <p>This is the <strong>Hormonal Cascade Effect</strong>. And it explains why single-ingredient supplements fail.</p>
+
+            <div class="expert-callout">
+                <p>Research from Johns Hopkins confirms that perimenopause involves "wild hormonal fluctuations" rather than simple decline &mdash; explaining why symptoms appear unpredictable and interconnected.</p>
+            </div>
+        </section>
+
+        <!-- Solution -->
+        <section>
+            <h2 class="section-heading">Why One Ingredient Will Never Be Enough</h2>
+
+            <p>Think about it: if four systems are cascading at once, why would a supplement targeting just one of them make you feel better?</p>
+
+            <p>Black cohosh addresses hot flashes. Good. But your cortisol is still spiking. Your sleep is still broken. Your metabolism is still stalled.</p>
+
+            <p>That's why women try supplement after supplement and say: "I've tried everything and nothing works."</p>
+
+            <p>They haven't tried everything. They've tried the same single-pathway approach, four different times.</p>
+
+            <p>The approach that works addresses the cascade at multiple points simultaneously.</p>
+
+            <div class="product-intro">
+                <img
+                    src="https://cdn.shopify.com/s/files/1/0462/8591/4267/files/peri-CDN_HERO_FRONT_6cecc63c-c354-40b4-92b0-f29a2e2f3bc4.png?v=1771978713"
+                    alt="Early Shift Perimenopause Support supplement bottle"
+                    class="product-image"
+                    width="280"
+                    height="380"
+                    loading="lazy"
+                >
+                <h3>Early Shift Perimenopause Support</h3>
+                <p>Combines four clinically studied herbs &mdash; each targeting a different link in the hormonal cascade:</p>
+
+                <div class="ingredient-list">
+                    <div class="ingredient-item">
+                        <strong>Ashwagandha</strong> <span>&mdash; regulates cortisol, reduces stress response, supports sleep</span>
+                    </div>
+                    <div class="ingredient-item">
+                        <strong>Black Cohosh</strong> <span>&mdash; targets estrogen receptors, reduces hot flash frequency and severity</span>
+                    </div>
+                    <div class="ingredient-item">
+                        <strong>Vitex (Chasteberry)</strong> <span>&mdash; supports progesterone production, stabilizes cycle fluctuations</span>
+                    </div>
+                    <div class="ingredient-item">
+                        <strong>Maca Root</strong> <span>&mdash; boosts energy, supports libido, enhances hormonal adaptation</span>
+                    </div>
+                </div>
+
+                <p class="transparency-note">No proprietary blends. Every dose listed on the label. You know exactly what you're taking and why.</p>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <h2 class="section-heading">What Women Are Saying</h2>
+
+            <div class="testimonial">
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-text">"I was skeptical because I'd already tried Amberen and Estroven with zero results. But by week 3, I was sleeping through the night for the first time in months. By week 6, the brain fog lifted. I feel like myself again."</p>
+                <p class="testimonial-author">Margaret, 48</p>
+                <p class="testimonial-meta">Verified customer, 3-month subscriber</p>
+            </div>
+
+            <div class="testimonial">
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-text">"My husband noticed before I did. He said, 'You seem calmer.' I hadn't snapped at anyone in two weeks. That's when I knew it was working. I don't want to take 10 different pills &mdash; this one bottle covers everything."</p>
+                <p class="testimonial-author">Diane, 51</p>
+                <p class="testimonial-meta">Verified customer, 6-month subscriber</p>
+            </div>
+
+            <div class="testimonial">
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="testimonial-text">"My doctor dismissed everything as 'just stress.' I was tired of being told to try yoga. Early Shift was the first thing that actually addressed what was happening inside my body. The hot flashes reduced by week 4. The weight is finally moving."</p>
+                <p class="testimonial-author">Lisa, 44</p>
+                <p class="testimonial-meta">Verified customer, 3-month subscriber</p>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h2>Try Early Shift Risk-Free</h2>
+            <p class="cta-guarantee">60-Day Money-Back Guarantee</p>
+            <span class="cta-discount">Use code SECRET25 for 25% off</span>
+
+            <div class="cta-buttons">
+                <div>
+                    <p class="cta-best-value">Best Value</p>
+                    <a href="https://orthocliner.myshopify.com/cart/48056419385499:1?discount=SECRET25" class="cta-btn cta-btn-primary">3 Months &mdash; $107.97</a>
+                </div>
+                <a href="https://orthocliner.myshopify.com/cart/48056419352731:1?discount=SECRET25" class="cta-btn cta-btn-secondary">Try 1 Bottle &mdash; $44.97</a>
+            </div>
+        </section>
+
+    </article>
+
+    <!-- Disclosure -->
+    <footer class="disclosure">
+        <p>ADVERTISEMENT &mdash; This article is sponsored by Little Miss Mineral. Individual results may vary. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+    </footer>
+
+    <!-- WeTracked Scripts -->
+    <script async src="https://pixel.wetracked.io/orthocliner.myshopify.com/events.js"></script>
+    <script async src="https://pixel.wetracked.io/ppt.js"></script>
+
+</body>
+</html>
